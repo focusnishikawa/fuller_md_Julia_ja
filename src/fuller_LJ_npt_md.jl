@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: BSD-3-Clause
+# Copyright (c) 2025, Takeshi Nishikawa
 #=============================================================================
   fuller_LJ_npt_md.jl — フラーレン結晶 NPT分子動力学 (LJ剛体フル NPT-MD)
   JACC.jl を用いたポータブル CPU/GPU 版

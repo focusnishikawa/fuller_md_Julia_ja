@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: BSD-3-Clause
+# Copyright (c) 2025, Takeshi Nishikawa
 #=============================================================================
   FullerMD.jl — フラーレンNPT-MDシミュレーション用共有モジュール
   定数、ユーティリティ関数、入出力、結晶構造生成、近傍リスト。

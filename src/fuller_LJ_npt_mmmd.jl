@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: BSD-3-Clause
+# Copyright (c) 2025, Takeshi Nishikawa
 #=============================================================================
   fuller_LJ_npt_mmmd.jl — フラーレン結晶 NPT分子動力学
   (分子力学力場 + LJ分子間力)

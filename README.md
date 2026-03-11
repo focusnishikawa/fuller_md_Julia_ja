@@ -136,4 +136,4 @@ A (距離), amu (質量), eV (エネルギー), fs (時間), K (温度), GPa (�
 
 ## ライセンス
 
-オリジナル [fuller_md](https://github.com/focusnishikawa/fuller_md) プロジェクトと同一。
+本プロジェクトは [BSD 3-Clause License](LICENSE) の下で公開されています。

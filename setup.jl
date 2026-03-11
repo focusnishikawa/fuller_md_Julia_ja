@@ -1,4 +1,6 @@
 #!/usr/bin/env julia
+# SPDX-License-Identifier: BSD-3-Clause
+# Copyright (c) 2025, Takeshi Nishikawa
 # fuller_md_Julia 初期セットアップスクリプト
 # 使い方: julia setup.jl [バックエンド]
 #   バックエンド: threads (デフォルト), cuda, amdgpu, oneapi

@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: BSD-3-Clause
+# Copyright (c) 2025, Takeshi Nishikawa
 #=============================================================================
   fuller_airebo_npt_md.jl — フラーレン結晶 NPT分子動力学 (AIREBO: REBO-II + LJ)
   JACC.jl を用いた CPU/GPU ポータブル版
