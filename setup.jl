@@ -1,0 +1,25 @@
+#!/usr/bin/env julia
+# fuller_md_Julia 初期セットアップスクリプト
+# 使い方: julia setup.jl [バックエンド]
+#   バックエンド: threads (デフォルト), cuda, amdgpu, oneapi
+
+import Pkg
+Pkg.activate(@__DIR__)
+Pkg.add("JACC")
+
+backend = length(ARGS) >= 1 ? ARGS[1] : "threads"
+println("JACCバックエンド設定: $backend")
+
+import JACC
+JACC.set_backend(backend)
+
+if backend == "cuda"
+    Pkg.add("CUDA")
+elseif backend == "amdgpu"
+    Pkg.add("AMDGPU")
+elseif backend == "oneapi"
+    Pkg.add("oneAPI")
+end
+
+Pkg.instantiate()
+println("セットアップ完了。バックエンド: $backend")

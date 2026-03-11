@@ -1,0 +1,8 @@
+# このファイルを LocalPreferences.toml にコピーしてバックエンドを設定:
+#   "threads" - CPU マルチスレッド (デフォルト)
+#   "cuda"    - NVIDIA GPU (CUDA.jl が必要)
+#   "amdgpu"  - AMD GPU (AMDGPU.jl が必要)
+#   "oneapi"  - Intel GPU (oneAPI.jl が必要)
+
+[JACC]
+backend = "threads"
